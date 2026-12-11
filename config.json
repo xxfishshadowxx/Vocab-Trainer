@@ -1,0 +1,223 @@
+{
+  "settings": {
+    "active": "animals",
+    "languages": [
+      "english",
+      "pinyin"
+    ],
+    "prompt": "pinyin", 
+    "answer": "english"
+  },
+  "lists": {
+    "animals": {
+      "cat": {
+        "english": "cat",
+        "pinyin": "māo"
+      },
+      "dog": {
+        "english": "dog",
+        "pinyin": "gǒu"
+      },
+      "rabbit": {
+        "english": "rabbit",
+        "pinyin": "tù zi"
+      },
+      "horse": {
+        "english": "horse",
+        "pinyin": "mǎ"
+      },
+      "cow": {
+        "english": "cow",
+        "pinyin": "niú"
+      },
+      "sheep": {
+        "english": "sheep",
+        "pinyin": "mián yáng"
+      },
+      "pig": {
+        "english": "pig",
+        "pinyin": "zhū"
+      },
+      "bird": {
+        "english": "bird",
+        "pinyin": "niǎo"
+      },
+      "fish": {
+        "english": "fish",
+        "pinyin": "yú"
+      },
+      "duck": {
+        "english": "duck",
+        "pinyin": "yā"
+      }
+    },
+    "foods": {
+      "water": {
+        "english": "water",
+        "pinyin": "shuǐ"
+      },
+      "tea": {
+        "english": "tea",
+        "pinyin": "chá"
+      },
+      "apple": {
+        "english": "apple",
+        "pinyin": "píng guǒ"
+      },
+      "milk": {
+        "english": "milk",
+        "pinyin": "niú nǎi"
+      },
+      "bread": {
+        "english": "bread",
+        "pinyin": "miàn bāo"
+      },
+      "coffee": {
+        "english": "coffee",
+        "pinyin": "kā fēi"
+      },
+      "rice": {
+        "english": "rice",
+        "pinyin": "mǐ fàn"
+      },
+      "egg": {
+        "english": "egg",
+        "pinyin": "jī dàn"
+      },
+      "banana": {
+        "english": "banana",
+        "pinyin": "xiāng jiāo"
+      },
+      "noodles": {
+        "english": "noodles",
+        "pinyin": "miàn tiáo"
+      }
+    },
+    "transportation": {
+      "car": {
+        "english": "car",
+        "pinyin": "qì chē"
+      },
+      "bus": {
+        "english": "bus",
+        "pinyin": "gōng jiāo chē"
+      },
+      "train": {
+        "english": "train",
+        "pinyin": "huǒ chē"
+      },
+      "airplane": {
+        "english": "airplane",
+        "pinyin": "fēi jī"
+      },
+      "bicycle": {
+        "english": "bicycle",
+        "pinyin": "zì xíng chē"
+      },
+      "boat": {
+        "english": "boat",
+        "pinyin": "chuán"
+      },
+      "taxi": {
+        "english": "taxi",
+        "pinyin": "chū zū chē"
+      },
+      "subway": {
+        "english": "subway",
+        "pinyin": "dì tiě"
+      },
+      "truck": {
+        "english": "truck",
+        "pinyin": "kǎ chē"
+      },
+      "motorcycle": {
+        "english": "motorcycle",
+        "pinyin": "mó tuō chē"
+      }
+    },
+    "numbers": {
+      "zero": {
+        "english": "zero",
+        "pinyin": "líng"
+      },
+      "one": {
+        "english": "one",
+        "pinyin": "yī"
+      },
+      "two": {
+        "english": "two",
+        "pinyin": "èr"
+      },
+      "three": {
+        "english": "three",
+        "pinyin": "sān"
+      },
+      "four": {
+        "english": "four",
+        "pinyin": "sì"
+      },
+      "five": {
+        "english": "five",
+        "pinyin": "wǔ"
+      },
+      "six": {
+        "english": "six",
+        "pinyin": "liù"
+      },
+      "seven": {
+        "english": "seven",
+        "pinyin": "qī"
+      },
+      "eight": {
+        "english": "eight",
+        "pinyin": "bā"
+      },
+      "nine": {
+        "english": "nine",
+        "pinyin": "jiǔ"
+      }
+    },
+    "everyday": {
+      "book": {
+        "english": "book",
+        "pinyin": "shū"
+      },
+      "friend": {
+        "english": "friend",
+        "pinyin": "péng you"
+      },
+      "teacher": {
+        "english": "teacher",
+        "pinyin": "lǎo shī"
+      },
+      "student": {
+        "english": "student",
+        "pinyin": "xué sheng"
+      },
+      "school": {
+        "english": "school",
+        "pinyin": "xué xiào"
+      },
+      "computer": {
+        "english": "computer",
+        "pinyin": "diàn nǎo"
+      },
+      "tomorrow": {
+        "english": "tomorrow",
+        "pinyin": "míng tiān"
+      },
+      "today": {
+        "english": "today",
+        "pinyin": "jīn tiān"
+      },
+      "pen": {
+        "english": "pen",
+        "pinyin": "bǐ"
+      },
+      "chair": {
+        "english": "chair",
+        "pinyin": "yǐ zi"
+      }
+    }
+  }
+}
